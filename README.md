@@ -1,32 +1,28 @@
-<div align="center" style="padding: 20px;">
+<div align="center">
 
-    <img src="https://project-management-gs.vercel.app/favicon.ico" width="80" alt="Project Logo" style="margin-bottom: 10px;">
+<img src="https://project-management-gs.vercel.app/favicon.ico" width="80" alt="Project Logo">
 
-    <h1 style="font-size: 38px; font-weight: 800; color: #d00000;">
-        🚀 Project Management Platform
-    </h1>
+<h1>🚀 Project Management Platform</h1>
 
-    <h3 style="font-weight: 500; color: #444;">
-        A modern, scalable, and workspace-driven project management experience
-    </h3>
+<h3>A modern, scalable, workspace-driven project management experience</h3>
 
-    <br>
+<br>
 
-    <a href="https://github.com/GreatStackDev/project-management/blob/main/LICENSE.md">
-        <img src="https://img.shields.io/github/license/GreatStackDev/project-management?style=for-the-badge&color=ef233c" alt="License Badge">
-    </a>
-    <a href="https://github.com/GreatStackDev/project-management/pulls">
-        <img src="https://img.shields.io/badge/PRs-Welcome-2b9348?style=for-the-badge" alt="PRs Welcome">
-    </a>
-    <a href="https://github.com/GreatStackDev/project-management/issues">
-        <img src="https://img.shields.io/github/issues/GreatStackDev/project-management?style=for-the-badge&color=f77f00" alt="Issues Badge">
-    </a>
+<a href="https://github.com/GreatStackDev/project-management/blob/main/LICENSE.md">
+    <img src="https://img.shields.io/github/license/GreatStackDev/project-management?style=for-the-badge&color=ef233c">
+</a>
+<a href="https://github.com/GreatStackDev/project-management/pulls">
+    <img src="https://img.shields.io/badge/PRs-Welcome-2b9348?style=for-the-badge">
+</a>
+<a href="https://github.com/GreatStackDev/project-management/issues">
+    <img src="https://img.shields.io/github/issues/GreatStackDev/project-management?style=for-the-badge&color=f77f00">
+</a>
 
-    <br><br>
+<br><br>
 
-    <p style="color:#666; max-width: 700px;">
-        Built with React, Tailwind, and modern workflow patterns — balancing usability, clarity, and performance.
-    </p>
+<p>
+    Built with React, Tailwind, and modern workflow patterns — balancing usability, clarity, and performance.
+</p>
 
 </div>
 
